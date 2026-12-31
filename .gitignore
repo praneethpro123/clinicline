@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts.bak
+
+# local env files
+.env
+.env.local
+.env*.local
+
+# logs and os files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.tsbuildinfo
+
+# local vercel folder
+.vercel
